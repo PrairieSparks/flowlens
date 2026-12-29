@@ -8,7 +8,7 @@
 
 <br />
 
-[![Latest Release](https://img.shields.io/github/v/release/Horikita-9-Suzune-Max-Ultrafast/flowlens?style=for-the-badge&logo=github&color=2563eb&label=Release)](https://github.com/Horikita-9-Suzune-Max-Ultrafast/flowlens/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/PrairieSparks/flowlens?style=for-the-badge&logo=github&color=2563eb&label=Release)](https://github.com/PrairieSparks/flowlens/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows%2010%2F11-x64-0ea5e9?style=for-the-badge&logo=windows11&logoColor=white)](#快速上手)
 [![Rust + Tauri v2](https://img.shields.io/badge/Rust%20%2B%20Tauri-v2-f97316?style=for-the-badge&logo=rust&logoColor=white)](#架构设计)
 [![React 19](https://img.shields.io/badge/React%2019-TypeScript-06b6d4?style=for-the-badge&logo=react&logoColor=white)](#架构设计)
@@ -16,7 +16,7 @@
 
 <br />
 
-**[下载便携版 v0.4.0](https://github.com/Horikita-9-Suzune-Max-Ultrafast/flowlens/releases/latest)** &nbsp;·&nbsp;
+**[下载便携版 v0.4.0](https://github.com/PrairieSparks/flowlens/releases/latest)** &nbsp;·&nbsp;
 **[视觉画廊](#实机视觉画廊)** &nbsp;·&nbsp;
 **[核心能力](#核心亮点)** &nbsp;·&nbsp;
 **[方案对比](#对比传统网络监控工具)** &nbsp;·&nbsp;
@@ -138,7 +138,7 @@
 
 ### 1. 下载便携版（开箱即用，约 7 MB）
 
-1. 前往 **[GitHub Releases](https://github.com/Horikita-9-Suzune-Max-Ultrafast/flowlens/releases/latest)** 下载 `FlowLens-v0.4.0-windows-x64-portable.zip`（可选核对 `SHA256SUMS.txt`）。
+1. 前往 **[GitHub Releases](https://github.com/PrairieSparks/flowlens/releases/latest)** 下载 `FlowLens-v0.4.0-windows-x64-portable.zip`（可选核对 `SHA256SUMS.txt`）。
 2. 解压至任意固定目录（如 `D:\Apps\FlowLens\`），双击运行 **`FlowLens.exe`**。
 3. 点击首页顶部提示条中的 **「开启永久免 UAC 提权」**（或在 `设置中心 → 轻量与后台驻留` 中开启开关），确认这 **1 次 UAC** 后，即可立即启用原生 ETW 实时字节计量，此后开机与重启永不再弹窗。
 
@@ -187,7 +187,7 @@ flowchart LR
 
 ```powershell
 # 1. 克隆仓库
-git clone https://github.com/Horikita-9-Suzune-Max-Ultrafast/flowlens.git
+git clone https://github.com/PrairieSparks/flowlens.git
 cd flowlens
 
 # 2. 构建前端资源并运行测试
